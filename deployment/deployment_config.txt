@@ -1,0 +1,19 @@
+PROJECT: Missing Value Identification – Data Analysis
+
+Environment:
+- Google Colab
+- Python 3
+- Pandas
+- Matplotlib
+
+Execution:
+1. Open Missing_Value_Identification_Data_Analysis.ipynb in Google Colab.
+2. Load the Titanic dataset.
+3. Run the notebook cells sequentially from top to bottom.
+4. Review the generated missing-value summary, visualizations, and findings.
+
+Deployment Type:
+Notebook-based data analysis. No web application or production server deployment is required.
+
+Reproducibility:
+The analysis is implemented using Python and Pandas and can be rerun in Google Colab using the same dataset and notebook.
