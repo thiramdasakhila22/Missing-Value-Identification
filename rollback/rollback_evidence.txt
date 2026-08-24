@@ -1,0 +1,26 @@
+ROLLBACK EVIDENCE
+
+Project:
+Missing Value Identification – Data Analysis
+
+Current Version:
+The current analysis is maintained in the GitHub repository as the submitted Jupyter Notebook.
+
+Rollback Method:
+If a future change introduces an error, the repository can be rolled back to the previous stable Git commit using GitHub version history.
+
+Rollback Procedure:
+1. Open the repository's commit history.
+2. Identify the last known stable commit.
+3. Review the changes introduced after that commit.
+4. Restore the previous stable version if required.
+5. Re-run the notebook to verify that the analysis works correctly.
+
+Validation:
+The notebook's outputs, missing-value counts, percentages, visualizations, and findings should be checked after restoration.
+
+Current Analysis Baseline:
+- Dataset rows: 891
+- Dataset columns: 12
+- Total missing cells: 866
+- Overall missing-data percentage: 8.10%
